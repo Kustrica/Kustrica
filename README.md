@@ -40,7 +40,7 @@
     <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/telegram.svg" width="48" style="border-radius:12px;" alt="Telegram" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:laixdanik@gmail.com" target="_blank">
+  <a href="mailto:kustrica.tech@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="48" style="border-radius:12px;" alt="Gmail" />
   </a>
   &nbsp;&nbsp;&nbsp;
