@@ -36,7 +36,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://t.me/kustric" target="_blank">
+  <a href="https://t.me/kustricadev" target="_blank">
     <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/telegram.svg" width="48" style="border-radius:12px;" alt="Telegram" />
   </a>
   &nbsp;&nbsp;&nbsp;
